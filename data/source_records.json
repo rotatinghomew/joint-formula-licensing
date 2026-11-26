@@ -1,0 +1,210 @@
+{
+  "rights": [
+    {
+      "party": "A",
+      "purpose": "bakery",
+      "markets": [
+        "GZ",
+        "ZZ"
+      ],
+      "kind": "execute",
+      "from": "2026-01-01",
+      "to": "2027-01-01"
+    },
+    {
+      "party": "B",
+      "purpose": "bakery",
+      "markets": [
+        "GZ",
+        "ZZ"
+      ],
+      "kind": "execute",
+      "from": "2026-01-01",
+      "to": "2026-11-30"
+    },
+    {
+      "party": "C",
+      "purpose": "bakery",
+      "markets": [
+        "GZ",
+        "ZZ"
+      ],
+      "kind": "execute",
+      "from": "2026-11-30",
+      "to": "2027-01-01"
+    }
+  ],
+  "royalties": [
+    {
+      "payee": "A",
+      "purpose": "bakery",
+      "market": "GZ",
+      "from": "2026-11-01",
+      "to": "2027-01-01",
+      "share": 6000
+    },
+    {
+      "payee": "joint-fund",
+      "purpose": "bakery",
+      "market": "GZ",
+      "from": "2026-11-01",
+      "to": "2026-12-15",
+      "share": 4000
+    },
+    {
+      "payee": "B",
+      "purpose": "bakery",
+      "market": "GZ",
+      "from": "2026-12-15",
+      "to": "2027-01-01",
+      "share": 4000
+    }
+  ],
+  "representatives": [
+    {
+      "actor": "buyer-a",
+      "party": "A",
+      "from": "2026-10-01",
+      "to": "2026-12-01"
+    },
+    {
+      "actor": "buyer-b",
+      "party": "A",
+      "from": "2026-12-01",
+      "to": "2027-01-01"
+    }
+  ],
+  "licenses": [
+    {
+      "id": "AG-1",
+      "customer": "bread-1",
+      "purpose": "bakery",
+      "markets": [
+        "GZ"
+      ],
+      "outlets": [
+        "store",
+        "kiosk"
+      ],
+      "exclusive": true,
+      "except_customers": [
+        "bread-5"
+      ],
+      "from": "2026-11-10",
+      "to": "2026-12-20",
+      "rate_cents": 21,
+      "payee_order": [
+        "A",
+        "joint-fund",
+        "B"
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "id": "Q-2",
+      "customer": "bread-2",
+      "purpose": "bakery",
+      "markets": [
+        "GZ",
+        "ZZ"
+      ],
+      "outlets": [
+        "store"
+      ],
+      "exclusive": false,
+      "from": "2026-11-20",
+      "to": "2026-12-10",
+      "partial_accepted": true
+    },
+    {
+      "id": "Q-3",
+      "customer": "bread-5",
+      "purpose": "bakery",
+      "markets": [
+        "GZ"
+      ],
+      "outlets": [
+        "store"
+      ],
+      "exclusive": false,
+      "from": "2026-11-20",
+      "to": "2026-12-10"
+    }
+  ],
+  "disputes": [
+    {
+      "id": "P50",
+      "purpose": "bakery",
+      "market": "GZ",
+      "outlet": "kiosk",
+      "held_from": "2026-11-25",
+      "held_to": "2026-12-12"
+    }
+  ],
+  "sales": [
+    {
+      "report_ref": "M1",
+      "trade_ref": "S201",
+      "seller": "bread-1",
+      "license": "AG-1",
+      "market": "GZ",
+      "outlet": "kiosk",
+      "purpose": "bakery",
+      "qty": 43,
+      "sold_on": "2026-12-05"
+    },
+    {
+      "report_ref": "M2",
+      "trade_ref": "S201",
+      "seller": "bread-1",
+      "license": "AG-1",
+      "market": "GZ",
+      "outlet": "kiosk",
+      "purpose": "bakery",
+      "qty": 43,
+      "sold_on": "2026-12-05"
+    },
+    {
+      "report_ref": "M3",
+      "trade_ref": "S202",
+      "seller": "bread-1",
+      "license": "AG-1",
+      "market": "GZ",
+      "outlet": "store",
+      "purpose": "bakery",
+      "qty": 18,
+      "sold_on": "2026-12-18"
+    }
+  ],
+  "approvals": [
+    {
+      "proposal": "Q-2",
+      "party": "A",
+      "actor": "buyer-a",
+      "markets": [
+        "GZ",
+        "ZZ"
+      ],
+      "approved_on": "2026-11-23"
+    },
+    {
+      "proposal": "Q-2",
+      "party": "B",
+      "actor": "broker-b",
+      "markets": [
+        "ZZ"
+      ],
+      "approved_on": "2026-11-24"
+    },
+    {
+      "proposal": "Q-2",
+      "party": "C",
+      "actor": "broker-c",
+      "markets": [
+        "ZZ"
+      ],
+      "approved_on": "2026-12-02"
+    }
+  ]
+}
